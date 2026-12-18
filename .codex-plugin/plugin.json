@@ -1,6 +1,6 @@
 {
   "name": "linkbunny-exchange",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run contextual nofollow link exchanges for sites you control, approving each placement before it goes live.",
   "author": {
     "name": "LinkBunny",
@@ -9,7 +9,14 @@
   "homepage": "https://getlinkbunny.com/mcp#exchange",
   "repository": "https://github.com/hboon/linkbunny-exchange-codex",
   "license": "MIT",
-  "keywords": ["backlinks", "nofollow", "link-exchange", "seo", "mcp"],
+  "keywords": [
+    "backlinks",
+    "nofollow",
+    "link-exchange",
+    "link-building",
+    "seo",
+    "mcp"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
